@@ -1,0 +1,36 @@
+body {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+/*Mobile-HP*/
+@media only screen and ( min-width:480px) {
+    body {
+        background-color: lightblue;
+    }
+    h1 {
+        font-size: xx-small;
+    }
+    p {}
+}
+
+/*Tablet-Tab*/
+@media only screen and ( min-width:768px) {
+    body {
+        background-color: lightpink;
+    }
+    h1 {
+        font-size: medium;
+    }
+    p {}
+}
+
+/*Laptop-PC*/
+@media only screen and ( min-width:1200px) {
+ body {
+        background-color: lightyellow;
+ }
+    h1 {
+        font-size: xx-large;
+    }
+    p {}
+}
